@@ -1,10 +1,11 @@
-import React from 'react'
-import type { TxType } from '@/types'
+import React from "react";
 
-type Props = { amount: number; type: TxType; withSign?: boolean }
-export default function Amount({ amount, type, withSign = true }: Props) {
-  const sign = type === 'income' ? '+' : '-'
-  const className = type === 'income' ? 'tot-income' : 'tot-expense'
-  const formatted = amount.toLocaleString('ja-JP')
-  return <span className={className}>{withSign ? `${sign}` : ''}{formatted}円</span>
-}
+type Props = { amount: number; type: "income" | "expense" };
+
+const Amount: React.FC<Props> = ({ amount, type }) => {
+  const sign = type === "income" ? "+" : "-";
+  const color = type === "income" ? "text-green-600" : "text-red-600";
+  return <span className={color}>{sign}{Math.abs(amount).toLocaleString()}円</span>;
+};
+
+export default Amount;

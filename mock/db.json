@@ -162,11 +162,27 @@
     },
     {
       "id": "ｍｍ",
-      "date": "2025-08-14",
-      "category": "旅行",
+      "date": "2025-08-28",
+      "category": "買い物",
       "type": "expense",
-      "amount": 100000,
-      "memo": "家族５人"
+      "amount": 5000,
+      "memo": ""
+    },
+    {
+      "id": "ｍｍ",
+      "date": "2025-08-28",
+      "category": "買い物",
+      "type": "expense",
+      "amount": 5000,
+      "memo": ""
+    },
+    {
+      "id": "tx-21",
+      "date": "2025-08-27",
+      "category": "主張",
+      "type": "expense",
+      "amount": 10000,
+      "memo": ""
     }
   ]
 }
